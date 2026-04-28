@@ -1,0 +1,61 @@
+Metadata-Version: 2.4
+Name: argus-sec
+Version: 1.0.0
+Summary: Open Source Security Platform — Recon, Web Pentest, Network Scan, AI Red Teaming
+Author-email: Octarinox <info@octarinox.ge>
+License: MIT
+Keywords: security,pentest,recon,red-team,ai-security
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Information Technology
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Topic :: Security
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: click>=8.1
+Requires-Dist: httpx>=0.27
+Requires-Dist: rich>=13.0
+Requires-Dist: python-nmap>=0.7
+Requires-Dist: dnspython>=2.6
+Requires-Dist: openai>=1.0
+Requires-Dist: anthropic>=0.25
+Requires-Dist: jinja2>=3.1
+Requires-Dist: reportlab>=4.0
+Requires-Dist: python-docx>=1.1
+Requires-Dist: pydantic>=2.0
+Requires-Dist: asyncio-mqtt>=0.16
+Requires-Dist: apscheduler>=3.10
+Dynamic: license-file
+
+# Argus 👁️
+
+**Open Source Security Platform** — Recon · Web Pentest · Network Scan · AI Red Teaming · Report Generation
+
+> Built by [Octarinox](https://octarinox.ge) | MIT License | © 2026
+
+## Install
+```bash
+pip install argus-sec
+```
+
+## Quick Start
+```bash
+argus scan --target example.com
+argus web --target https://example.com
+argus ai-test --endpoint https://api.example.com/chat
+argus report --format pdf
+```
+
+## Modules
+| Module | Description |
+|--------|-------------|
+| `recon` | Subdomain enum, DNS, Shodan, crt.sh |
+| `web` | SQLi, XSS, CSRF, header audit, fuzzing |
+| `network` | Port scan, banner grab, CVE mapping |
+| `ai` | Prompt injection, jailbreak testing |
+| `monitor` | Scheduled rescans, diff alerts |
+| `report` | PDF/DOCX report generation |
+
+## License
+MIT License — Copyright © 2026 Octarinox (შპს ოქტარინოქსი · ID: 400374858)
